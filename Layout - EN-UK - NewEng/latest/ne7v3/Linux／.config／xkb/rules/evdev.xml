@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE xkbConfigRegistry SYSTEM "xkb.dtd">
+<!-- info here https://xkbcommon.org/doc/current/user-configuration.html -->
+<xkbConfigRegistry version="1.1">
+
+  <layoutList>
+
+<!--   Add from here to the next comment to your evdev.xml   -->
+<!--   (add the whole file if there isn't one already)   -->
+
+    <layout>
+      <configItem>
+        <name>UKNE7v3</name>
+        <shortDescription>NE7v3</shortDescription>
+        <description>NewEng 7.3 2025 (NumRow, Caps, dichars)</description>
+      </configItem>
+      <variantList />
+    </layout>
+
+<!--   Up to here   -->
+    
+  </layoutList>
+
+</xkbConfigRegistry>
