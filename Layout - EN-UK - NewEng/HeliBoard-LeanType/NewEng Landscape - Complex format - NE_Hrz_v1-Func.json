@@ -1,0 +1,64 @@
+// NOTE: this only works by dividing the JSON file into two parts:
+// 1. The top three rows go in the keyboard layout configuration.
+// 2. The bottom row goes in the "Functional keys" of the "Secondary Layouts" section.
+// This is necessary because this layout places some custom letter keys in the bottom row, which is controlled solely by the "Functional Keys" config.
+// This JSON file is designed to work in LeanType, a fork of HeliBoard.
+// I haven't checked if HeliBoard has this feature.
+// The JSON style is based on FlorisBoard's JSON.
+
+// Layout ID, to match the keyboard layout up with a symbols layout:
+// This: NE_Hrz_v1-Alph
+// Symb: NE_Hrz_v1-Symb
+// Func: NE_Hrz_v1-Func
+
+
+// FUNCTIONAL KEYS -- SEPARATE SECTION
+// NOTE that the symbol layer must also be encoded into this custom Functional Keys layer.
+
+[
+  [
+    { "label": "shift", "width": 0.1 },
+    { "type": "placeholder" },
+    { "label": "delete", "width": 0.1 }
+  ],
+  [
+    { "label": "symbol_alpha" },
+    { "label": "comma", "type": "function" },
+
+    { "$": "keyboard_state_selector",
+      "alphabet": { "label": "ʃ" },
+      "symbols": { "label": "°" },
+      "moreSymbols": { "label": "̊" }
+    },
+    { "$": "keyboard_state_selector",
+      "alphabet": { "label": "ч" },
+      "symbols": { "label": "numpad" },
+      "moreSymbols": { "label": "numpad" }
+    },
+    { "$": "keyboard_state_selector",
+      "alphabet": { "label": "ð" },
+      "symbols": { "label": "•" },
+      "moreSymbols": { "label": "̇" }
+    },
+
+    { "label": "space", "type": "space", "width": 0.5 },
+
+    { "$": "keyboard_state_selector",
+      "alphabet": { "label": "ƕ" },
+      "symbols": { "label": "…" },
+      "moreSymbols": { "label": "̈" }
+    },
+    { "$": "keyboard_state_selector",
+      "alphabet": { "label": "ꝏ" },
+      "symbols": { "label": "~" },
+      "moreSymbols": { "label": "~" }
+    },
+    { "$": "keyboard_state_selector",
+      "alphabet": { "label": "ȣ" },
+      "symbols": { "label": "~" },
+      "moreSymbols": { "label": "~" }
+    },
+    { "label": "period", "type": "function" },
+    { "label": "action" }
+  ]
+]

@@ -1,0 +1,80 @@
+[
+  [
+    { "label": "[", "type": "function", "popup": { "relevant": [
+        { "label": "]" },
+        { "label": "{" },
+        { "label": "}" }
+    ] } },
+
+    { "label": "*", "type": "function", "popup": { "main":  { "label": "×" } } },
+
+    { "label": "+", "type": "function", "popup": { "main": { "label": "±" } } },
+
+    { "label": "3", "type": "numeric" },
+    { "label": "6", "type": "numeric" },
+    { "label": "9", "type": "numeric" },
+    { "label": "0", "type": "numeric" },
+
+    { "label": "$$$", "type": "function" },
+
+    { "label": "%", "type": "function", "popup": { "relevant": [
+        { "label": "‰" },
+        { "label": "&" },
+        { "label": "^" }
+    ] } },
+
+    { "label": "?", "type": "function", "popup": { "relevant": [
+        { "label": "!" },
+        { "label": "|" },
+        { "label": "¬" }
+    ] } }
+  ],
+
+
+  [
+    { "label": "<", "type": "function", "popup": { "relevant": [
+        { "label": ">" },
+        { "label": "≤" },
+        { "label": "≥" }
+    ] } },
+
+    { "label": "/", "type": "function", "popup": { "main": { "label": "÷" } } },
+    { "label": "-", "type": "function", "popup": { "main": { "label": "~" } } },
+
+    { "label": "2", "type": "numeric" },
+    { "label": "5", "type": "numeric" },
+    { "label": "8", "type": "numeric" },
+    { "label": "↋", "type": "numeric" },
+
+    { "label": "=", "type": "function", "popup": { "relevant": [ { "label": "≠"}, { "label": "≈"} ] } },
+    { "label": "#", "type": "function" },
+    { "label": "delete" }
+  ],
+
+
+  [
+    { "label": "alpha", "width": 0.1 },
+    { "label": "comma", "type": "function", "width": 0.05 },
+    { "label": ":", "type": "function", "width": 0.05, "popup": { "relevant": [
+        { "label": ";" },
+        { "label": "|" }
+    ] } },
+    { "label": "symbol", "width": 0.1 },
+
+    { "label": "1", "type": "numeric", "width": 0.1 },
+    { "label": "4", "type": "numeric", "width": 0.1 },
+    { "label": "7", "type": "numeric", "width": 0.1 },
+    { "label": "↊", "type": "numeric", "width": 0.1 },
+
+    { "label": "space", "type": "function", "width": 0.1 },
+
+    { "label": "(", "type": "function", "width": 0.05, "popup": { "relevant": [
+        { "label": ")" },
+        { "label": "|" }
+    ] } },
+
+    { "label": "period", "type": "function", "width": 0.05 },
+
+    { "label": "action", "width": 0.1 }
+  ]
+]

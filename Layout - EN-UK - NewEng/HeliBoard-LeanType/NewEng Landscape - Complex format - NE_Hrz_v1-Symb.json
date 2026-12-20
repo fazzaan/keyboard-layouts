@@ -1,0 +1,72 @@
+// NOTE: this only works by dividing the JSON file into two parts:
+// 1. The top three rows go in the keyboard layout configuration.
+// 2. The bottom row goes in the "Functional keys" of the "Secondary Layouts" section.
+// This is necessary because this layout places some custom letter keys in the bottom row, which is controlled solely by the "Functional Keys" config.
+// This JSON file is designed to work in LeanType, a fork of HeliBoard.
+// I haven't checked if HeliBoard has this feature.
+// The JSON style is based on FlorisBoard's JSON.
+
+// Layout ID, to match the keyboard layout up with a symbols layout:
+// This: NE_Hrz_v1-Symb
+// Alph: NE_Hrz_v1-Alph
+// Func: NE_Hrz_v1-Func
+
+[
+  [
+    { "label": "`" },
+    { "label": "1" },
+    { "label": "2" },
+    { "label": "3" },
+    { "label": "4" },
+    { "label": "5" },
+    { "label": "6" },
+    { "label": "7" },
+    { "label": "8" },
+    { "label": "9" },
+    { "label": "↊" },
+    { "label": "↋" },
+    { "label": "0" },
+    { "label": "{" },
+    { "label": "}" }
+  ],
+  [
+    { "label": "\\", "width": 0.06 },
+    { "label": "@" },
+    { "label": "#" },
+    { "label": "$$$" },
+    { "label": "_" },
+    { "label": "&" },
+    { "label": "<" },
+    { "label": "=" },
+    { "label": ">" },
+    { "label": "-", "popup": { "relevant": [ { "label": "–"}, { "label": "—"} ] } },
+    { "label": "+" },
+    { "label": "≈" },
+    { "label": "(" },
+    { "label": ")" },
+    { "label": "/", "width": 0.06 }
+
+
+
+  ],
+  [
+    { "label": "*" },
+    { "label": "\"" },
+    { "label": "'" },
+    { "label": ":" },
+    { "label": "%", "popup": { "main": { "label": "‰" } } },
+    { "label": "[" },
+    { "label": "|" },
+    { "label": "]" },
+    { "label": "÷" },
+    { "label": "×" },
+    { "label": ";" },
+    { "label": "!" },
+    { "label": "?" }
+  ]
+]
+
+//
+// FUNCTIONAL KEYS -- SEPARATE SECTION
+// The functional keys section includes some NewEng letters -- that is the only reason that we must use a dedicated functional keys section.
+// Please see -Func file.
